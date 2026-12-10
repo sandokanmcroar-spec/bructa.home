@@ -1,0 +1,6 @@
+{
+  "name": "BRUCTA — IT-Consulting & Systemarchitektur",
+  "description": "Präzise Systemarchitektur, Workflow-Automatisierung und souveräne Infrastruktur für den Mittelstand in Münster, Deutschland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
